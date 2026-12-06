@@ -6,7 +6,7 @@
 - 💬 Ask me about ...
 - 📫 How to reach me: Get a good teacher to learn! I recommend Venelouis.
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: the biggest number in the universe is... x! But, ok. Now you will say: x + 1 is bigger, i won!
+- ⚡ Fun fact: the biggest number in the universe is x! But, now you will say: x + 1 is bigger, i won!
 - --> My profile in Scratch: Criabasdoro2-0
 - --> My profile in Khan Academy: Rocketmind83
 - Some of my best games and simulators:
